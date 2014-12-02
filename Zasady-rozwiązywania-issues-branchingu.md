@@ -10,4 +10,4 @@ Każdego issue tworzymy jako brancha tworzonego na branchu `dev`. Nazywamy nowy 
 * rozwiązujemy potencjalne konflikty
 * puszujemy `dev`a
 * sprawdzamy jeszcze raz, czy wszystko działa poprawnie
-* jeżeli tak, to mergujemy brancha `dev` do `master` z flagą --no-ff. Jeżeli ten merge zamyka https://help.github.com/articles/closing-issues-via-commit-messages/jakąś issue, to nadajemy commitowi odpowiedzialnemu za mergowanie tytuł "closes #34" (numer 34 przykładowy). Vide [składnia tytułów commitów](https://help.github.com/articles/closing-issues-via-commit-messages/)
+* jeżeli tak, to mergujemy brancha `dev` do `master` z flagą `--no-ff`. Jeżeli ten merge zamyka jakąś issue, to nadajemy commitowi odpowiedzialnemu za mergowanie tytuł `closes #34` (numer 34 przykładowy). Vide [składnia tytułów commitów](https://help.github.com/articles/closing-issues-via-commit-messages/)
