@@ -5,7 +5,7 @@ Port pracy bazy danych mongo opisuje parametr "mongo_port":
         np. "mongo_port": 5005
 ```
 
-Adres IP serwera bazy danych mongo opisuje parametr "mongo_host":
+Nazwę domenową lub adres IP serwera bazy danych mongo opisuje parametr "mongo_host":
 ```
         np. "mongo_host": "127.0.0.1",
 ```
@@ -22,7 +22,7 @@ Warstwę bazy danych opisuje parametr "db_layer_config":
                 "port": "7766"
         },
 ```
-Gdzie pole "host" jest adresem IP a "port" portem na którym funkcjonuje warstwa bazodanowa.
+Gdzie pole "host" jest adresem IP lub nazwą domenową, a "port" portem na którym funkcjonuje warstwa bazodanowa.
 
 Warstwę biznesową opisuje parametr "biz_layer_config":        
 ```
@@ -31,4 +31,4 @@ Warstwę biznesową opisuje parametr "biz_layer_config":
                 "port": "7767"
         }
 ```
-Gdzie pole "host" jest adresem IP a "port" portem na którym funkcjonuje warstwa biznesowa.
+Gdzie pole "host" jest adresem IP lub nazwą domenową, a "port" portem na którym funkcjonuje warstwa biznesowa.
