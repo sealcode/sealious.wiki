@@ -2,7 +2,7 @@ Chip - to struktura danych pozwalających modułom komunikować się między sob
 
 Każdy developer może zdefiniować własny chip, ponieważ każdy moduł może definiowac własne chipy. Każdy taki chip musi należeć do któregoś z 4 typów chipów
 
-#Typy chipów
+##Typy chipów
 Typy chipów nie są dostępne do edycji dla dowolnego developera, w odróżnieniu od samych chipów. 
 W tej chwili mamy następujące typy chipów:
 *channel
