@@ -5,7 +5,7 @@ Każdy developer może zdefiniować własny chip, ponieważ każdy moduł może 
 ##Typy chipów
 Typy chipów nie są dostępne do edycji dla dowolnego developera, w odróżnieniu od samych chipów. 
 W tej chwili mamy następujące typy chipów:
-*channel
-*service
-*resource-type
-*module
+ * channel
+ * service
+ * resource-type
+ * module
