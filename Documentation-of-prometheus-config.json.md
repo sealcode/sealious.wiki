@@ -1,13 +1,19 @@
-{
-        "mongo_port": 27017,
-        "mongo_host": "127.0.0.1",
-        "mongo_db_name": "myproject",
-        "db_layer_config":{
+##Dokument prometheus-config.json opisuje parametry funkcjonowania serwera.
+###Port pracy bazy danych mongo opisuje parametr "mongo_port":
+        np. "mongo_port": 5005
+###Adres IP serwera bazy danych mongo opisuje parametr "mongo_host":
+        np. "mongo_host": "127.0.0.1",
+###Nazwę bazy danych mongo opisuje parametr "mongo_db_name":        
+        np. "mongo_db_name": "myproject",
+###Warstwę bazy danych opisuje parametr "db_layer_config":        
+        np. "db_layer_config":{
                 "host": "localhost",
                 "port": "7766"
         },
-        "biz_layer_config":{
+####Gdzie pole "host" jest adresem IP a "port" portem na którym funkcjonuje warstwa bazodanowa.
+###Warstwę biznesową opisuje parametr "biz_layer_config":        
+        np. "biz_layer_config":{
                 "host": "localhost",
                 "port": "7767"
         }
-}
+####Gdzie pole "host" jest adresem IP a "port" portem na którym funkcjonuje warstwa biznesowa.
