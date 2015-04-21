@@ -1,0 +1,17 @@
+First of all, it's recommended to set up your environment so you [don't need sudo to `npm install` packages](http://stackoverflow.com/questions/22152162/npm-cannot-install-dependencies-attempt-to-unlock-something-which-hasnt-been/25855403#25855403)
+```bash
+mkdir Sealious
+git clone https://github.com/Sealious/Sealious.git
+git clone https://github.com/Sealious/sealious-base-chips
+git clone https://github.com/Sealious/sealious-example app
+npm install sealious-base-chips
+cd sealious-base-chips
+npm link .
+cd ../Sealious
+npm link sealious-base-chips
+npm install .
+npm link .
+cd ../sealious-example-app
+npm link sealious
+npm install
+```
