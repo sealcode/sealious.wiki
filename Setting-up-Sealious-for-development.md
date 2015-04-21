@@ -15,3 +15,5 @@ cd ../sealious-example-app
 npm link sealious
 npm install
 ```
+
+[Download .sh file](https://github.com/Sealious/Sealious/blob/master/dev-setup.sh)
