@@ -3,19 +3,17 @@ First of all, it's recommended to set up your environment so you [don't need sud
 #!/bin/bash
 mkdir Sealious
 git clone https://github.com/Sealious/Sealious.git
-git clone https://github.com/Sealious/sealious-base-chips
+git clone https://github.com/Sealious/sealious-www-server
 git clone https://github.com/Sealious/sealious-example-app
-cd sealious-base-chips
-git checkout dev
-npm install .
+cd sealious-www-server
+npm install
 npm link .
-cd ../Sealious
-git checkout dev
-npm link sealious-base-chips
-npm install .
+cd ../sealious
+npm install 
 npm link .
 cd ../sealious-example-app
 npm link sealious
+npm link sealious-www-server
 npm install
 ```
 
