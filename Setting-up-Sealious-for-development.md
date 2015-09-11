@@ -1,4 +1,12 @@
 First of all, it's recommended to set up your environment so you [don't need sudo to `npm install` packages](http://stackoverflow.com/questions/22152162/npm-cannot-install-dependencies-attempt-to-unlock-something-which-hasnt-been/25855403#25855403)
+
+The setup is pretty lengthy, but we've prepared a short-cut for you:
+```bash
+curl https://raw.githubusercontent.com/Sealious/Sealious/dev/dev-setup.sh | bash
+```
+
+Running the above line is equivalent to calling:
+
 ```bash
 #!/bin/sh
 
