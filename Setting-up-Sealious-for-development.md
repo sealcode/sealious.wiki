@@ -46,3 +46,7 @@ npm link sealious-channel-rest;
 ```
 
 [Download .sh file](https://github.com/Sealious/Sealious/blob/dev/dev-setup.sh)
+or use one line command
+```bash
+curl https://raw.githubusercontent.com/Sealious/Sealious/dev/dev-setup.sh | bash
+```
