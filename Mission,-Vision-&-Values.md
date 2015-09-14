@@ -1,32 +1,20 @@
 Values
 ========
-independence,
-------------
-software that works on every system
-
-efficient application creation
+efficient application creation 
 -------------------------------
-saving programmers' time
+We save developers' time - thanks to high abstraction level, devs only need to describe *what* they want their app to do, not *how*
 
-ease of use
-----------------
-being easy to learn
-
-being developer-friendly
+ease-of-use
 ----------------------------
-developer experience, well-documented code, human-readable errors
-
-high abstraction level
---------------
-devs only need to describe *what* they want their app to do, not *how*
+developer experience, well-documented code, human-readable errors, being easy to learn
 
 open source
 ---------------------------
 everyone can use Sealious, everyone can contribute
 
-interoperability,
+interoperability
 ----------------
-apps created with Sealious can easily communicate with other apps.
+apps created with Sealious can easily communicate with other apps; software that works on every system
 
 Vision
 =====
