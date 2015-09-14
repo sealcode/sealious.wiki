@@ -12,9 +12,9 @@
 <br/>
 
 ##Marks
-<img src="https://cldup.com/UOK2MZ38an.png" width="240">
-<img src="https://cldup.com/dplvnaBm4M.png" width="240">
-<img src="https://cldup.com/4M-yuu00JW.png" width="240">
+<img src="https://cldup.com/UOK2MZ38an.png" width="220">
+<img src="https://cldup.com/dplvnaBm4M.png" width="220">
+<img src="https://cldup.com/4M-yuu00JW.png" width="220">
 
 <br/>
 
