@@ -1,4 +1,3 @@
-#Official logo
 ##Colorful version
 <img src="https://cldup.com/KUZBdXsk_5.png" width="600">
 
@@ -18,5 +17,5 @@
 
 <br/>
 
-##Download
-[Set of logos and marks](https://cloudup.com/cPMxXdNbI8g.zip)
+##Download svg files
+[Set of Sealious logos and marks](https://cloudup.com/cPMxXdNbI8g.zip)
