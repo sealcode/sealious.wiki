@@ -10,7 +10,7 @@ Running the above line is equivalent to calling:
 ```bash
 #!/bin/sh
 
-(git clone https://github.com/Sealious/Sealious.git) &
+(git clone --depth 100 https://github.com/Sealious/Sealious.git) &
 (git clone https://github.com/Sealious/sealious-www-server.git) &
 (git clone https://github.com/Sealious/sealious-channel-rest.git) &
 
@@ -42,6 +42,7 @@ cd hello-world
 npm link sealious;
 npm link sealious-www-server;
 npm link sealious-channel-rest;
+
 
 ```
 
