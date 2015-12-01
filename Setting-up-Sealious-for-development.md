@@ -2,7 +2,7 @@ First of all, it's recommended to set up your environment so you [don't need sud
 
 The setup is pretty lengthy, but we've prepared a short-cut for you:
 ```bash
-curl https://raw.githubusercontent.com/Sealious/Sealious/dev/dev-setup.sh | bash
+curl https://raw.githubusercontent.com/Sealious/Sealious/next/dev-setup.sh | bash
 ```
 
 Running the above line is equivalent to calling:
