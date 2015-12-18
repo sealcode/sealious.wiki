@@ -8,4 +8,4 @@ or use this one-liner:
 curl https://raw.githubusercontent.com/Sealious/sealious/next/dev-setup.sh | sh
 ```
 
-In case you decided to not use NVM, it's recommended to set up your environment so you [don't need sudo to `npm install` packages](http://stackoverflow.com/questions/22152162/npm-cannot-install-dependencies-attempt-to-unlock-something-which-hasnt-been/25855403#25855403) 
+In case you decided not to use NVM, it's recommended to set up your environment so you [don't need sudo to `npm install` packages](http://stackoverflow.com/questions/22152162/npm-cannot-install-dependencies-attempt-to-unlock-something-which-hasnt-been/25855403#25855403) 
